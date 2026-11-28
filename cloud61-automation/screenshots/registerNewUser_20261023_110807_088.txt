@@ -1,0 +1,9 @@
+TEST FAILURE DETAILS
+====================
+Test name: registerNewUser
+Browser: edge
+Timestamp: 2026-10-23T11:08:07.247732700
+Current URL: https://weather-app-ten-gamma-19.vercel.app/register
+Page title: Weather
+Exception type: com.microsoft.playwright.TimeoutError
+Failure reason: Timeout 15000ms exceeded

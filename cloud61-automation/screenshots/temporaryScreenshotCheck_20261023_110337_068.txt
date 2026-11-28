@@ -1,0 +1,9 @@
+TEST FAILURE DETAILS
+====================
+Test name: temporaryScreenshotCheck
+Browser: edge
+Timestamp: 2026-10-23T11:03:37.609513300
+Current URL: https://weather-app-ten-gamma-19.vercel.app/
+Page title: Weather
+Exception type: org.opentest4j.AssertionFailedError
+Failure reason: Temporary failure to test screenshot and text evidence
